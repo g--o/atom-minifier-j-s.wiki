@@ -16,5 +16,3 @@ In current versions there's a button.
 ### Path limits
 In first versions (1.x.x) If the file paths were too long for the args to be passed it just wouldn't work at all.
 This has been fixed in major release 2.0.0 and onwards.
-
-**enjoy!**
