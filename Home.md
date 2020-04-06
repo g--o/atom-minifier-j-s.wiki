@@ -2,12 +2,6 @@
 
 Here I'm gonna leave little tips and notes!
 
-**Re-loading the path of the file**
-
-For now (v2.0.0) you have to delete the textbox path field you want autocompletion for.
-Press ESC and then once again invoke the Minify command, and it should reload the path.
-Wil add a button soon.
-
 **Old Version numbers**
 
 The first versions (1.x.x) didn't make much sense in terms of version numbers.
